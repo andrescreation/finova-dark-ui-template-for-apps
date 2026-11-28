@@ -45,7 +45,14 @@ export function FAQSection() {
           </div>
           <h2 className="font-sans text-5xl font-normal mb-6 text-balance">Frequently asked questions</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Everything you need to know about Finova. Can&apos;t find your answer? Contact our support.
+            Everything you need to know about Finova. Can&apos;t find your answer?{" "}
+            <a
+              href="mailto:andrescreation1@gmail.com"
+              className="text-foreground underline underline-offset-4 hover:opacity-80 transition-opacity"
+            >
+              Contact our support
+            </a>
+            .
           </p>
         </div>
 

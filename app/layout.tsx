@@ -9,9 +9,11 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 const _playfair = Playfair_Display({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Finova - La banque nouvelle génération",
+  title: "Finova - Next-Generation Digital Banking by Andre",
   description:
-    "Découvrez la banque du futur avec Finova. Carte premium, gestion intelligente et services bancaires innovants.",
+    "Discover the future of digital banking with Finova, crafted by Andre. Premium metal cards, intelligent wealth management, and innovative financial services.",
+  authors: [{ name: "Andre", url: "mailto:andrescreation1@gmail.com" }],
+  creator: "Andre",
 }
 
 export default function RootLayout({
