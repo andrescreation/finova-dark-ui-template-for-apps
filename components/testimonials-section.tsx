@@ -6,9 +6,9 @@ import Image from "next/image"
 
 const testimonials = [
   {
-    name: "John Carter",
-    role: "VP of Finance at Agency",
-    content: "I have never encountered a better banking partner than Finova - they are exceptional!",
+    name: "Andre",
+    role: "Founder & Principal Architect",
+    content: "We built Finova to deliver institutional-grade security with an effortless dark-mode banking experience!",
     avatar: "/placeholder-user.jpg",
   },
   {
