@@ -21,10 +21,10 @@ const footerLinks = {
     { label: "Security", href: "#" },
   ],
   support: [
-    { label: "Help Center", href: "#" },
-    { label: "Contact", href: "#" },
-    { label: "FAQ", href: "#" },
-    { label: "Status", href: "#" },
+    { label: "Help Center", href: "#faq" },
+    { label: "Contact", href: "mailto:andrescreation1@gmail.com" },
+    { label: "FAQ", href: "#faq" },
+    { label: "Status", href: "#services" },
   ],
 }
 
@@ -46,7 +46,16 @@ export function Footer() {
               </svg>
               <span className="text-base font-medium text-foreground">Finova</span>
             </Link>
-            <p className="text-sm text-muted-foreground mb-6">The next-generation bank for everyone.</p>
+            <p className="text-sm text-muted-foreground mb-3">The next-generation bank for everyone.</p>
+            <p className="text-xs text-muted-foreground mb-6">
+              Direct Contact:{" "}
+              <a
+                href="mailto:andrescreation1@gmail.com"
+                className="text-foreground underline underline-offset-4 hover:opacity-80 transition-opacity"
+              >
+                andrescreation1@gmail.com
+              </a>
+            </p>
             <div className="flex gap-4">
               <Link
                 href="#"
@@ -141,7 +150,16 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-muted-foreground">© 2026 Finova. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">
+            © 2026 Finova. Founded &amp; crafted by <span className="text-foreground font-medium">Andre</span> (
+            <a
+              href="mailto:andrescreation1@gmail.com"
+              className="text-foreground underline underline-offset-4 hover:opacity-80 transition-opacity"
+            >
+              andrescreation1@gmail.com
+            </a>
+            ). All rights reserved.
+          </p>
           <p className="text-xs text-muted-foreground">Finova Inc. - Licensed payment institution</p>
         </div>
       </div>

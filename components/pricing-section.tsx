@@ -46,6 +46,7 @@ const plans = [
       "Customizable limits",
     ],
     cta: "Contact sales",
+    href: "mailto:andrescreation1@gmail.com",
     popular: false,
   },
 ]
@@ -104,34 +105,66 @@ export function PricingSection() {
                   ))}
                 </ul>
 
-                <button
-                  className={`relative flex items-center justify-center gap-0 rounded-full transition-all duration-300 w-full py-2 overflow-hidden ${
-                    plan.popular ? "bg-foreground text-background hover:bg-foreground/90" : "border border-border"
-                  }`}
-                >
-                  {!plan.popular && (
-                    <span className="absolute inset-0 bg-foreground rounded-full scale-x-0 origin-right group-hover:scale-x-100 transition-transform duration-300" />
-                  )}
-                  <span
-                    className={`text-sm pr-3 relative z-10 transition-colors duration-300 ${plan.popular ? "text-background" : "text-foreground group-hover:text-background"}`}
-                  >
-                    {plan.cta}
-                  </span>
-                  <span
-                    className={`w-8 h-8 rounded-full flex items-center justify-center relative z-10 ${
-                      plan.popular ? "bg-background" : ""
+                {plan.href ? (
+                  <a
+                    href={plan.href}
+                    className={`relative flex items-center justify-center gap-0 rounded-full transition-all duration-300 w-full py-2 overflow-hidden ${
+                      plan.popular ? "bg-foreground text-background hover:bg-foreground/90" : "border border-border"
                     }`}
                   >
-                    {plan.popular ? (
-                      <ArrowUpRight className="w-3.5 h-3.5 text-foreground" />
-                    ) : (
-                      <>
-                        <ArrowRight className="w-3.5 h-3.5 text-foreground group-hover:opacity-0 absolute transition-opacity duration-300" />
-                        <ArrowUpRight className="w-3.5 h-3.5 text-foreground group-hover:text-background opacity-0 group-hover:opacity-100 transition-all duration-300" />
-                      </>
+                    {!plan.popular && (
+                      <span className="absolute inset-0 bg-foreground rounded-full scale-x-0 origin-right group-hover:scale-x-100 transition-transform duration-300" />
                     )}
-                  </span>
-                </button>
+                    <span
+                      className={`text-sm pr-3 relative z-10 transition-colors duration-300 ${plan.popular ? "text-background" : "text-foreground group-hover:text-background"}`}
+                    >
+                      {plan.cta}
+                    </span>
+                    <span
+                      className={`w-8 h-8 rounded-full flex items-center justify-center relative z-10 ${
+                        plan.popular ? "bg-background" : ""
+                      }`}
+                    >
+                      {plan.popular ? (
+                        <ArrowUpRight className="w-3.5 h-3.5 text-foreground" />
+                      ) : (
+                        <>
+                          <ArrowRight className="w-3.5 h-3.5 text-foreground group-hover:opacity-0 absolute transition-opacity duration-300" />
+                          <ArrowUpRight className="w-3.5 h-3.5 text-foreground group-hover:text-background opacity-0 group-hover:opacity-100 transition-all duration-300" />
+                        </>
+                      )}
+                    </span>
+                  </a>
+                ) : (
+                  <button
+                    className={`relative flex items-center justify-center gap-0 rounded-full transition-all duration-300 w-full py-2 overflow-hidden ${
+                      plan.popular ? "bg-foreground text-background hover:bg-foreground/90" : "border border-border"
+                    }`}
+                  >
+                    {!plan.popular && (
+                      <span className="absolute inset-0 bg-foreground rounded-full scale-x-0 origin-right group-hover:scale-x-100 transition-transform duration-300" />
+                    )}
+                    <span
+                      className={`text-sm pr-3 relative z-10 transition-colors duration-300 ${plan.popular ? "text-background" : "text-foreground group-hover:text-background"}`}
+                    >
+                      {plan.cta}
+                    </span>
+                    <span
+                      className={`w-8 h-8 rounded-full flex items-center justify-center relative z-10 ${
+                        plan.popular ? "bg-background" : ""
+                      }`}
+                    >
+                      {plan.popular ? (
+                        <ArrowUpRight className="w-3.5 h-3.5 text-foreground" />
+                      ) : (
+                        <>
+                          <ArrowRight className="w-3.5 h-3.5 text-foreground group-hover:opacity-0 absolute transition-opacity duration-300" />
+                          <ArrowUpRight className="w-3.5 h-3.5 text-foreground group-hover:text-background opacity-0 group-hover:opacity-100 transition-all duration-300" />
+                        </>
+                      )}
+                    </span>
+                  </button>
+                )}
               </div>
             </div>
           ))}
